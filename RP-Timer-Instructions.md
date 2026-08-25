@@ -1,14 +1,14 @@
-To use the timer:
-1. First set the timer settings similar to the RP setting.
-1. Wait for the RP count to hit 0. 
-1. When the RP is about to open on 0 (the last roll), you'll hear a clicking sound. That's when you wanna click start.
+Purpose:
 
-Whenever you change any of the settings on the RP, for now:
-You'll need to hit reset, then repeat the above steps.
+How to start the timer:
+1. First set the timer settings similar to the RP setting. (AT,SD,BED,RC)
+[Image Here]
 
+2. Next wait for the RP's RCount(RC) to hit 0, Or Enter the current RC that's on the RP
+[Image Here]
+ 
+3. When the RP is Fully open you SHOULD press "Start", Although you can choose to start WHENEVER, like just before it opens, after it closes etc...
+[Image Here]
 
-I tested it out for over an hour and the time itself is pretty precise if not perfect, but the sound is the issue. 
-Dont trust the sound! (Might be a bluetooth or sound source / execution issue.) Sometimes its accurate, sometimes its way off, but... 
-You can trust the screen as far as I tested. 
-
-Please test it out and let me know if you run into issues.
+*Whenever you change any of the time based settings on the RP(AT,SD,BED,RC), for now:
+You'll need to hit reset, then repeat the above steps.*
